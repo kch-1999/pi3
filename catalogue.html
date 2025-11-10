@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalogue - Bibliothèque</title>
+    <link rel="stylesheet" href="catalogue.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h1>Boutique Bibliothèque</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="page3.html">Accueil</a></li>
+                <li><a href="catalogue.html">Catalogue</a></li>
+                <li><a href="bibliothecaire.html">Espace Bibliothécaire</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <section class="catalogue">
+        <h2>Nos Livres Disponibles</h2>
+        <div class="book-cards" id="bookCards">
+            <!-- Les livres seront ajoutés ici dynamiquement -->
+        </div>
+    </section>
+
+    <!-- Modal d'Emprunt -->
+    <div id="borrowModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Formulaire d'Emprunt</h2>
+            <form id="borrowForm" onsubmit="submitForm(event)">
+                <label for="cin">CIN :</label>
+                <input type="text" id="cin" required>
+                <label for="email">Adresse Email :</label>
+                <input type="email" id="email" required>
+                <label for="phone">Numéro de téléphone :</label>
+                <input type="text" id="phone" required>
+                <label for="duration">Durée de l'emprunt (en jours) :</label>
+                <input type="number" id="duration" required>
+                <button type="submit">Emprunter</button>
+            </form>
+            <div id="successMessage" class="success-message" style="display:none;">
+                <p>Emprunt effectué avec succès !</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal pour les détails -->
+<!-- Modal pour les détails -->
+<div id="detailsModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeDetailsModal()">&times;</span>
+        <h2 id="detailsTitle"></h2>
+        <img id="detailsImage" alt="Book Image">
+        <p id="detailsDescription"></p>
+        <p><strong>Auteur:</strong> <span id="detailsAuthor"></span></p>
+        <p><strong>Exemplaires disponibles:</strong> <span id="detailsAvailable"></span></p>
+        <p><strong>Maison d'édition:</strong> <span id="detailsMaison"></span></p>
+    </div>
+</div>
+
+
+
+    <script src="catalogue.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #f8f8f8;
+    padding: 20px;
+    text-align: center;
+}
+
+header .logo h1 {
+    font-size: 2rem;
+    color: #ff4081;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.catalogue {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.book-cards {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.book-card {
+    width: 200px;
+    border: 1px solid #ddd;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.book-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.book-card h3 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.book-card p {
+    font-size: 1rem;
+    color: #333;
+}
+
+.borrow-btn {
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.borrow-btn:hover {
+    background-color: #ff4081;
+}
+
+/* Style du Modal */
+.modal {
+    display: none; /* Le modal est caché par défaut */
+    position: fixed; /* Position fixe pour rester au-dessus du contenu */
+    z-index: 1; /* S'assurer que le modal est au-dessus des autres éléments */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Fond sombre pour le modal */
+    overflow: auto; /* Permet le défilement si nécessaire */
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Contenu du Modal */
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    animation: modalIn 0.5s ease-out;
+}
+
+/* Animation d'entrée du Modal */
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Style de fermeture du modal */
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 25px;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Style du message de succès */
+.success-message {
+    display: none; /* Cacher par défaut */
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+    text-align: center;
+    animation: successMessageIn 1s ease-out;
+}
+
+/* Animation du message de succès */
+@keyframes successMessageIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.success-message p {
+    margin: 0;
+}
+
+/* Style du formulaire */
+form label {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+form input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+form button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+form button:hover {
+    background-color: #45a049;
+}
+.button-group {
+    display: flex;
+    gap: 10px; /* Espacement entre les boutons */
+}
+
+.borrow-btn,
+.details-btn {
+    width: 100%; /* Pour remplir la largeur */
+    padding: 10px 15px; /* Pour le confort de clic */
+    font-size: 16px; /* Taille de texte uniforme */
+    border: none; /* Supprimer les bordures par défaut */
+    border-radius: 5px; /* Coins arrondis pour un style moderne */
+    cursor: pointer;
+    text-align: center; /* Aligner le texte */
+    background-color: #eb0909; /* Couleur de fond pour "Emprunter" */
+    color: #fff; /* Couleur du texte */
+    transition: background-color 0.3s ease;
+}
+
+.details-btn {
+    background-color: #28a745; /* Couleur différente pour "Détails" */
+}
+
+.borrow-btn:hover,
+.details-btn:hover {
+    background-color: #0056b3; /* Couleur plus sombre au survol */
+}
+
+.details-btn:hover {
+    background-color: #218838; /* Couleur différente au survol */
+}
+

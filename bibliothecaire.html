@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Bibliothécaire</title>
+    <link rel="stylesheet" href="bibliothecaire.css">
+</head>
+<body>
+    <header>
+        <h1>Espace Bibliothécaire</h1>
+        <nav>
+            <ul>
+                <li><a href="page3.html">Accueil</a></li>
+                <li><a href="catalogue.html">Catalogue</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="add-book-section">
+        <h2>Ajouter un Livre</h2>
+        <form id="addBookForm" onsubmit="submitAddBook(event)">
+            <label for="title">Nom du Livre:</label>
+            <input type="text" id="title" required>
+
+            <label for="author">Auteur:</label>
+            <input type="text" id="author" required>
+
+            <label for="publisher">Maison d'édition:</label>
+            <input type="text" id="publisher" required>
+
+            <label for="available">Nombre d'exemplaires:</label>
+            <input type="number" id="available" required min="1">
+
+            <label for="image">Image du livre:</label>
+            <input type="file" id="image" accept="image/*" required>
+
+            <button type="submit">Ajouter</button>
+        </form>
+
+        <div id="successMessage" class="success-message" style="display:none;">
+            <p>Le livre a été ajouté avec succès !</p>
+        </div>
+    </section>
+
+    <script src="bibliothecaire.js"></script>
+</body>
+</html>
